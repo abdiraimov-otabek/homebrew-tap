@@ -4,7 +4,7 @@ cask "halo" do
 
   url "https://halo-mac.com/get/Halo-#{version}.dmg"
   name "Halo"
-  desc "Dynamic Island for the Mac notch, or any screen"
+  desc "Dynamic Island for the notch, or any screen"
   homepage "https://halo-mac.com/"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "halo" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Halo.app"
 
