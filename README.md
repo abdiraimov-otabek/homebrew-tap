@@ -1,6 +1,7 @@
 # homebrew-tap
 
 ```sh
+brew trust abdiraimov-otabek/tap   # Homebrew 7+ asks once for third-party taps
 brew install abdiraimov-otabek/tap/diskreceipt
 brew install abdiraimov-otabek/tap/claude-done
 brew install --cask abdiraimov-otabek/tap/halo
