@@ -1,6 +1,6 @@
 cask "halo" do
-  version "4.1.1"
-  sha256 "2efb03c0a13e0fdc2086c93d6d0b485cb680afb7ad88c18465a9be628f9e994e"
+  version "4.1.2"
+  sha256 "adfc3f60097dff43ba2fbd92ab6b9c77b32cc37cee438cd1cec55d76bb57eb77"
 
   url "https://halo-mac.com/get/Halo-#{version}.dmg"
   name "Halo"
