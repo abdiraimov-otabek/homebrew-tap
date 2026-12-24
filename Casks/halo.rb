@@ -1,6 +1,6 @@
 cask "halo" do
-  version "4.1.2"
-  sha256 "adfc3f60097dff43ba2fbd92ab6b9c77b32cc37cee438cd1cec55d76bb57eb77"
+  version "4.2.0"
+  sha256 "f3b315fd58961f07efa4e845078e80c6935cde8f0b83448a80af741c1c7db32f"
 
   url "https://halo-mac.com/get/Halo-#{version}.dmg"
   name "Halo"
@@ -26,7 +26,5 @@ cask "halo" do
 
   caveats <<~EOS
     Halo asks for a license key the first time it opens. Buy one at https://halo-mac.com/#buy
-    Halo is not notarized yet: the first time, open it, then click Open Anyway in
-    System Settings > Privacy & Security.
   EOS
 end
